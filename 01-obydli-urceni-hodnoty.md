@@ -20,6 +20,13 @@ Nařízení provádí § 398 odst. 6 větu druhou insolvenčního zákona (záko
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NS* [29 NSCR 190/2022](https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/E04FF9315F0A89C5C1258AE6001B86AA?openDocument) — 21. 12. 2023, kat. A
+  > „Pro účely posouzení, zda dlužník není povinen vydat ke zpeněžení své „obydlí“ (§ 398 odst. 6 insolvenčního zákona), se v případě, že jde o zpeněžení ideálního podílu k věci (o zpeněžení nehmotné věci v právním smyslu), který dlužníku zajišťuje bydlení „ve věci“, v „části věci“ nebo „v součásti věci“ („věci“ coby hmotné věci v právním smyslu), určí výsledná hodnota potřebná k zajištění obydlí v dlužníkově bydlišti tak, že se stanoví v rozsahu daném velikostí ideálního podílu k věci, který má být zpeněžen"
+- *NS* [29 NSCR 35/2021](https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/D02954870FE506D4C12589F000180275?openDocument) — 26. 4. 2023, kat. A
+  > „Je věcí insolvenčního správce, zda jako podklad ke zpracování zprávy pro oddlužení využije znalecký posudek o ocenění nemovitých věcí, vyhotovený pro účely exekučního řízení, v němž je dlužník povinným. Pro tyto účely přihlédne insolvenční správce zejména k tomu, k jakému datu byly nemovité věci oceněny ve znaleckém posudku. Znalecký posudek, který je insolvenční správce ve smyslu ustanovení 398a odst. 2 insolvenčního zákona povinen připojit ke zprávě pro oddlužení, je-li v majetkové podstatě nemovitá věc, nemusí splňovat náležitosti vyžadované ustanovením § 127a o. s. ř. Ustanovení § 24 odst. 1 zákona č. 191/2020 Sb. (ve znění pozdějších předpisů) se nevztahuje na rozhodnutí insolvenčního soudu podle ustanovení § 398 odst. 3 a 6 insolvenčního zákona o vydání majetku insolvenčnímu správci ke zpeněžení"
+
 #### Systematika — skupina „Obydlí dlužníka“
 
 Ve zdroji stojí před § 1 skupinový nadpis „Obydlí dlužníka“, který pokrývá § 1 a 2; před § 3 pak nadpis „Určení hodnoty obydlí“, pod nějž spadá § 3 a navazující § 4 až 9. § 1 a 2 tedy vymezují *předmět* ochrany (co je obydlí a jaká je jeho hodnota), § 3 až 9 *limit* ochrany (do jaké hodnoty dlužník obydlí vydat nemusí).
@@ -110,6 +117,11 @@ Formulace „Platí, že“ zavádí **fikci**, proti níž se protidůkaz nepř
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NS* [29 NSCR 190/2022](https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/E04FF9315F0A89C5C1258AE6001B86AA?openDocument) — 21. 12. 2023, kat. A
+  > „Pro účely posouzení, zda dlužník není povinen vydat ke zpeněžení své „obydlí“ (§ 398 odst. 6 insolvenčního zákona), se v případě, že jde o zpeněžení ideálního podílu k věci (o zpeněžení nehmotné věci v právním smyslu), který dlužníku zajišťuje bydlení „ve věci“, v „části věci“ nebo „v součásti věci“ („věci“ coby hmotné věci v právním smyslu), určí výsledná hodnota potřebná k zajištění obydlí v dlužníkově bydlišti tak, že se stanoví v rozsahu daném velikostí ideálního podílu k věci, který má být zpeněžen"
+
 #### Stavba jako součást pozemku nebo práva stavby (odst. 1)
 
 Podle občanského zákoníku je součástí pozemku i stavba na něm zřízená, s výjimkou staveb dočasných (§ 506 odst. 1 OZ); stavba vyhovující právu stavby je součástí tohoto práva, které je věcí nemovitou, ale také podléhá ustanovením o nemovitých věcech (§ 1242 OZ). Občanskoprávně tedy předmětem vlastnictví není samostatná stavba, nýbrž pozemek (resp. právo stavby) se stavbou jako součástí. Odst. 1 pro účely nařízení stanoví, že **obydlím je stavba, která plní účel obydlí**, nikoli automaticky celý pozemek nebo celé právo stavby. Pozemek se do obydlí zahrne jen v rozsahu odst. 2. Tím se zabraňuje tomu, aby se ochrana obydlí mechanicky rozšířila na rozsáhlé pozemky jen proto, že na nich stojí obytná stavba; právo stavby se přitom může vztahovat i na pozemek, kterého sice není pro stavbu zapotřebí, ale slouží k jejímu lepšímu užívání (§ 1240 odst. 2 OZ).
@@ -179,6 +191,11 @@ Obydlím je stavba plnící účel obydlí; pozemky se do něj zahrnou jen tehdy
 > (2) Částka na zajištění obydlí v dlužníkově bydlišti se určí jako součin statistické hodnoty a koeficientu růstu cen. Zjištěná částka se zaokrouhlí na celé koruny směrem nahoru.
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NS* [29 NSCR 190/2022](https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/E04FF9315F0A89C5C1258AE6001B86AA?openDocument) — 21. 12. 2023, kat. A
+  > „Pro účely posouzení, zda dlužník není povinen vydat ke zpeněžení své „obydlí“ (§ 398 odst. 6 insolvenčního zákona), se v případě, že jde o zpeněžení ideálního podílu k věci (o zpeněžení nehmotné věci v právním smyslu), který dlužníku zajišťuje bydlení „ve věci“, v „části věci“ nebo „v součásti věci“ („věci“ coby hmotné věci v právním smyslu), určí výsledná hodnota potřebná k zajištění obydlí v dlužníkově bydlišti tak, že se stanoví v rozsahu daném velikostí ideálního podílu k věci, který má být zpeněžen"
 
 #### Struktura vzorce — výpočet krok za krokem
 

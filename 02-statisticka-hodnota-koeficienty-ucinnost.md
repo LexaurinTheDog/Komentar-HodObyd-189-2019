@@ -377,6 +377,11 @@ Koeficient růstu cen = index cen starších bytů „ČR celkem“ za poslední
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NS* [29 NSCR 190/2022](https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/E04FF9315F0A89C5C1258AE6001B86AA?openDocument) — 21. 12. 2023, kat. A
+  > „Pro účely posouzení, zda dlužník není povinen vydat ke zpeněžení své „obydlí“ (§ 398 odst. 6 insolvenčního zákona), se v případě, že jde o zpeněžení ideálního podílu k věci (o zpeněžení nehmotné věci v právním smyslu), který dlužníku zajišťuje bydlení „ve věci“, v „části věci“ nebo „v součásti věci“ („věci“ coby hmotné věci v právním smyslu), určí výsledná hodnota potřebná k zajištění obydlí v dlužníkově bydlišti tak, že se stanoví v rozsahu daném velikostí ideálního podílu k věci, který má být zpeněžen"
+
 #### Funkce koeficientu
 
 Koeficient zohledňovaných osob je „násobkem“, o němž hovoří § 398 odst. 6 věta druhá insolvenčního zákona: limitní hodnota = částka na zajištění obydlí × koeficient zohledňovaných osob, zaokrouhleno na celé koruny nahoru (§ 3 odst. 1). Přizpůsobuje limit velikosti domácnosti, kterou má obydlí zajišťovat. Pojem zohledňované osoby vymezuje § 3 odst. 1 věta druhá (osoba, která s dlužníkem žije ve společné domácnosti a které je dlužník zároveň povinen poskytovat výživné — podrobně kap. 1); sám dlužník se nezapočítává.

@@ -2,7 +2,7 @@
 
 <!-- LOCAL-HLOUBKOVY-VYKLAD-GENERATED -->
 
-> Tento soubor je aditivní analytická vrstva komentáře. Zachovává všechny dosavadní kapitoly, citace, zásady a modality a nic z nich nenahrazuje. Věcná zjištění níže vycházejí pouze z obsahu tohoto repozitáře; chybějící místní oporu dokument označuje jako kontrolní prioritu, nikoli jako domnělý právní závěr. Místní karty rozhodnutí k nařízení v repozitáři zatím nejsou (složka `judikatura/` se doplní strojově později), repozitář neobsahuje místní důvodovou zprávu a statistické publikace ČSÚ, na něž nařízení odkazuje, místně k dispozici nejsou; dokument proto žádné rozhodnutí ani statistický údaj neuvádí a tyto absence vede jako mezery.
+> Tento soubor je aditivní analytická vrstva komentáře. Zachovává všechny dosavadní kapitoly, citace, zásady a modality a nic z nich nenahrazuje. Věcná zjištění níže vycházejí pouze z obsahu tohoto repozitáře; chybějící místní oporu dokument označuje jako kontrolní prioritu, nikoli jako domnělý právní závěr. Složka [judikatura/](judikatura/README.md) obsahuje dvě strojově doplněné karty NS k insolvenčnímu zákonu (29 NSCR 190/2022 a 29 NSCR 35/2021), repozitář neobsahuje místní důvodovou zprávu a statistické publikace ČSÚ, na něž nařízení odkazuje, místně k dispozici nejsou; dokument proto nad rámec těchto karet žádné rozhodnutí ani statistický údaj neuvádí a absence vede jako mezery.
 
 ## Jak mapu číst
 
@@ -366,9 +366,9 @@ Odpovědnost insolvenčního správce za chybný výpočet ani jiné sekundárn�
 ## 9. Judikatura, nosné důvody a hranice použitelnosti
 
 **Zjištění z místního komentáře.**
-Místní složka karet rozhodnutí v repozitáři zatím není (složka `judikatura/` se doplní strojově později); obsahuje tedy **0 karet rozhodnutí**. Soubor zásad odkazuje na **0 místních karet s použitelnou citací** a výslovně uvádí, že zásady jsou dovozeny z textu nařízení, prováděného zákona a systematiky, nikoli z judikatorních tezí. Kapitoly obsahují **0 citací nebo odkazů na rozhodovací praxi**.
-- [Metodická poznámka](00-uvod.md): „Komentář necituje soudní rozhodnutí a neuvádí spisové značky; výklad vychází z textu nařízení, z prováděného § 398 odst. 6 insolvenčního zákona, ze souvisejících předpisů, ze systematiky a z obecných výkladových zásad.“
-- [Poznámka k metodě](00-uvod.md): „Komentář neobsahuje judikaturu ani spisové značky“
+Místní složka [judikatura/](judikatura/README.md) obsahuje **2 karty rozhodnutí** Nejvyššího soudu, obě kategorie A: 29 NSCR 190/2022 (při zpeněžení ideálního podílu se výsledná hodnota obydlí stanoví v rozsahu velikosti podílu; citováno u § 1, 2, 3 a 9) a 29 NSCR 35/2021 (znalecký posudek ve zprávě pro oddlužení; citováno u § 1). Obě vykládají insolvenční zákon, nikoli text nařízení; zásady jsou dovozeny z textu nařízení, prováděného zákona a systematiky, nikoli z judikatorních tezí.
+- [Karta NS 29 NSCR 190/2022](judikatura/NS-29-NSCR-190-2022.md): výsledná hodnota se „stanoví v rozsahu daném velikostí ideálního podílu k věci, který má být zpeněžen“.
+- [Poznámka k metodě](00-uvod.md): „Judikatura je omezena na dvě strojově doplněné karty NS z místních zdrojů“
 
 Místní korpus neposkytuje rozpoznanou kartu ani citaci rozhodnutí; judikatorní závěr se proto nesmí domýšlet. Až budou karty doplněny, je třeba je přednostně porovnat s otázkami, které kapitoly samy označují jako otevřené (seznam je kontrolní, nikoli tvrzením o existenci rozhodnutí):
 - hrubý, nebo čistý výtěžek a vztah k § 398 odst. 6 větě první insolvenčního zákona ([§ 1](01-obydli-urceni-hodnoty.md));
@@ -388,7 +388,7 @@ Místní korpus neposkytuje rozpoznanou kartu ani citaci rozhodnutí; judikatorn
 - Rozhodovací linii popište jako shodu, vývoj, rozpor nebo otevřenou otázku a uveďte míru její stability.
 - Rozhodnutí k znění § 4 až 8 před novelou č. 305/2025 Sb. (kraje, zvýšení „o hodnotu pozemku“, pevné třetí čtvrtletí) nepřenášejte na nové znění bez ověření, že řeší nezměněný znak normy; rozhodnutí k obecné ochraně obydlí v insolvenčním zákoně ověřte v sesterském repozitáři `Komentar-IZ-182-2006`.
 
-**Místní opora.** [rejstřík komentáře](INDEX.md); [místní výkladové otázky](VYKLADOVE-OTAZKY.md); [místní zásady](ZASADY.md); [Poznámka k metodě](00-uvod.md). Složka `judikatura/` zatím chybí — **mezera**.
+**Místní opora.** [rejstřík komentáře](INDEX.md); [místní výkladové otázky](VYKLADOVE-OTAZKY.md); [místní zásady](ZASADY.md); [Poznámka k metodě](00-uvod.md). Složka [judikatura/](judikatura/README.md) obsahuje dvě karty NS k insolvenčnímu zákonu; judikatura přímo k textu nařízení chybí — **mezera**.
 
 ## 10. Konkurenční výklady, protiargumenty a hraniční případy
 
@@ -530,7 +530,7 @@ Vzorová osnova úplné subsumpce pro tento předpis (syntéza ze struktury kazu
 **Zjištění z místního komentáře.**
 Stav poznání je posuzován nad **úvodem a 2 kapitolami**. Následující matice je redakční diagnostika, nikoli automatické věcné hodnocení správnosti komentáře.
 Předpisové kontrolní mezery zjištěné z místní struktury:
-- místní judikatura chybí: 0 karet, složka `judikatura/` se doplní strojově později; soubor zásad proto neposkytuje odkaz na místní kartu s citovatelnou tezí;
+- místní judikatura přímo k nařízení chybí; dvě karty NS (29 NSCR 190/2022, 29 NSCR 35/2021) vykládají insolvenční zákon, soubor zásad na ně neodkazuje;
 - místní důvodová zpráva k nařízení ani k novele č. 305/2025 Sb. v repozitáři není;
 - statistické publikace ČSÚ (soubor „Ceny nemovitostí“, indexy realizovaných cen bytů, počty obyvatel obcí) místně k dispozici nejsou — všechna čísla kazuistik jsou hypotetická;
 - úplné původní znění § 4 až 8 před novelou č. 305/2025 Sb. kapitoly popisují jen v rozsahu změn;
@@ -558,7 +558,7 @@ Matice zachycuje pouze přítomnost textového signálu v místní kapitole. Hod
 
 ### Kontrolní priority podle místní struktury
 
-- **Judikatura:** textový signál je jen v úvodu, a to jako výslovné konstatování absence; obě kapitoly jej nemají. Po strojovém doplnění složky `judikatura/` je nutné projít otázky z vrstvy 9 a katalog sporů z vrstvy 10.
+- **Judikatura:** kapitola 01 (§ 1–3) a kapitola 02 (§ 9) obsahují strojově doplněné karty NS s poznámkou „K místní judikaturní kartě“; otázky z vrstvy 9 a katalog sporů z vrstvy 10 je třeba při dalším doplnění karet znovu projít.
 - **Aplikace v úvodu:** úvod obsahuje postup výpočtu, nikoli kazuistiku, což odpovídá jeho přehledové funkci; obě kapitoly mají u každého ustanovení kazuistiku, subsumpci, checklist i přehled důkazů.
 - **Statistická data:** žádný výpočet v kapitolách nestojí na skutečném údaji ČSÚ; před použitím v konkrétní věci je třeba ověřit existenci a podobu odkazovaných tabulek „2-4“, „1-4“ a „2.1“.
 

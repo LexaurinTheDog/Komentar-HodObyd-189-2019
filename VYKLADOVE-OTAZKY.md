@@ -2,7 +2,7 @@
 
 <!-- LOCAL-VYKLADOVE-OTAZKY-GENERATED -->
 
-> Tento dokument je pracovní kontrolní mapa sepisovatele komentáře. Vychází výhradně z místních kapitol, místního znění předpisu a souborů **ZASADY.md** a **PRAVNI-MODALITY.md**. Místní důvodová zpráva ani místní karty rozhodnutí v repozitáři zatím nejsou (složka `judikatura/` se doplní strojově později) a statistické publikace ČSÚ, na něž nařízení odkazuje, nejsou místně k dispozici; dokument proto tyto absence výslovně vede jako mezery. Nepřidává tezi převzatou z internetu ani nedoplňuje chybějící právo odhadem.
+> Tento dokument je pracovní kontrolní mapa sepisovatele komentáře. Vychází výhradně z místních kapitol, místního znění předpisu a souborů **ZASADY.md** a **PRAVNI-MODALITY.md**. Místní důvodová zpráva v repozitáři není, složka [judikatura/](judikatura/README.md) obsahuje jen dvě strojově doplněné karty NS k insolvenčnímu zákonu a statistické publikace ČSÚ, na něž nařízení odkazuje, nejsou místně k dispozici; dokument proto tyto absence výslovně vede jako mezery. Nepřidává tezi převzatou z internetu ani nedoplňuje chybějící právo odhadem.
 
 ## Jak dokument používat
 
@@ -114,7 +114,7 @@ Důkazní břemeno nařízení ani kapitoly výslovně nerozvrhují. Ze zákonn�
 
 **Jak ji řešit.** Pro každý znak normy vytvořte řádek: rozhodná skutečnost, kdo ji tvrdí, dostupný důkaz, kdo důkaz opatřuje, míra přesvědčení a následek neprokázání. Oddělte skutkové zjištění (pobyt, užívání, domácnost), odbornou prognózu (výtěžek — znalec) a právní kvalifikaci (dům, nezbytný pozemek, zohledňovaná osoba). Ověřte, že posudek, výtěžek a vymezení obydlí zahrnují tytéž pozemky. Právní argument nenahrazuje skutkové zjištění a hypotetické číslo nenahrazuje údaj ČSÚ.
 
-**Místní opora.** [§ 1](01-obydli-urceni-hodnoty.md); [§ 2](01-obydli-urceni-hodnoty.md); [§ 3](01-obydli-urceni-hodnoty.md); [§ 8](02-statisticka-hodnota-koeficienty-ucinnost.md); [§ 9](02-statisticka-hodnota-koeficienty-ucinnost.md); [Rozhodné skutečnosti, dokazování a riziko nejistoty](HLOUBKOVY-VYKLAD.md); [místní modality](PRAVNI-MODALITY.md). Místní judikatura k dokazování zatím chybí — **mezera**.
+**Místní opora.** [§ 1](01-obydli-urceni-hodnoty.md); [§ 2](01-obydli-urceni-hodnoty.md); [§ 3](01-obydli-urceni-hodnoty.md); [§ 8](02-statisticka-hodnota-koeficienty-ucinnost.md); [§ 9](02-statisticka-hodnota-koeficienty-ucinnost.md); [Rozhodné skutečnosti, dokazování a riziko nejistoty](HLOUBKOVY-VYKLAD.md); [místní modality](PRAVNI-MODALITY.md). K dokazování se vztahuje karta NS 29 NSCR 35/2021 (znalecký posudek ve zprávě pro oddlužení); jiná místní judikatura chybí — **mezera**.
 
 ## 7. Jaké právní následky, sankce a prostředky ochrany navazují?
 
@@ -157,14 +157,14 @@ Nejčastější střety, které kapitoly řeší: **objektivizace × místní p�
 ## 9. Co skutečně plyne z místní judikatury a kde jsou její hranice?
 
 **Odpověď pro tento komentář.**
-Místní složka karet rozhodnutí v repozitáři zatím není (složka `judikatura/` se doplní strojově později); obsahuje tedy **0** karet rozhodnutí a v systematickém souboru zásad je odkazováno na **0** různých místních karet s použitelnou citací.
-- [Metodická poznámka](00-uvod.md): „Komentář necituje soudní rozhodnutí a neuvádí spisové značky; výklad vychází z textu nařízení, z prováděného § 398 odst. 6 insolvenčního zákona, ze souvisejících předpisů, ze systematiky a z obecných výkladových zásad.“
+Místní složka [judikatura/](judikatura/README.md) obsahuje **2** karty rozhodnutí NS (kat. A): 29 NSCR 190/2022 a 29 NSCR 35/2021; soubor zásad na ně neodkazuje.
+- [Karta NS 29 NSCR 190/2022](judikatura/NS-29-NSCR-190-2022.md): výsledná hodnota se „stanoví v rozsahu daném velikostí ideálního podílu k věci, který má být zpeněžen“.
 
-Místní korpus neposkytuje citovatelnou judikatorní tezi; judikatorní odpověď se proto nesmí domýšlet. Po doplnění karet je třeba je přednostně porovnat s otázkami, které kapitoly označují jako otevřené: hrubý × čistý výtěžek, rozsah nezbytného pozemku a právo stavby, vyživovací povinnost a rozhodný okamžik pro počet zohledňovaných osob, koeficienty nižší než 1 a horní mez, pojem „dům“, poslední zveřejněné čtvrtletí a jmenovatel indexu, společná domácnost při péči obou rodičů, společný návrh manželů, rozhodné znění § 4 až 8 po novele a forma prováděcího předpisu.
+Místní korpus poskytuje judikatorní tezi jen k ideálnímu podílu a k podkladům zprávy pro oddlužení; jinde se judikatorní odpověď nesmí domýšlet. Po doplnění karet je třeba je přednostně porovnat s otázkami, které kapitoly označují jako otevřené: hrubý × čistý výtěžek, rozsah nezbytného pozemku a právo stavby, vyživovací povinnost a rozhodný okamžik pro počet zohledňovaných osob, koeficienty nižší než 1 a horní mez, pojem „dům“, poslední zveřejněné čtvrtletí a jmenovatel indexu, společná domácnost při péči obou rodičů, společný návrh manželů, rozhodné znění § 4 až 8 po novele a forma prováděcího předpisu.
 
 **Jak ji řešit.** U každého rozhodnutí oddělte výrok, nosný důvod, podpůrnou úvahu a skutkové či procesní předpoklady. Ověřte, zda soud vykládal stejné znění a stejný právní problém — zejména zda nešlo o znění § 4 až 8 před novelou č. 305/2025 Sb. (kraje, zvýšení o hodnotu pozemku, pevné třetí čtvrtletí). Právní větu nerozšiřujte na situaci, kterou rozhodnutí neřešilo; rozhodnutí k obecné ochraně obydlí v insolvenčním zákoně ověřte v sesterském repozitáři `Komentar-IZ-182-2006`. Chybějící místní judikaturu označte jako mezeru.
 
-**Místní opora.** [místní zásady](ZASADY.md); [Poznámka k metodě](00-uvod.md); [Judikatura, nosné důvody a hranice použitelnosti](HLOUBKOVY-VYKLAD.md). Přehled místní judikatury zatím chybí — **mezera**.
+**Místní opora.** [místní zásady](ZASADY.md); [Poznámka k metodě](00-uvod.md); [Judikatura, nosné důvody a hranice použitelnosti](HLOUBKOVY-VYKLAD.md). Přehled místní judikatury: [judikatura/README.md](judikatura/README.md) (2 karty NS).
 
 ## 10. Jaké systematické, kolizní a časové vazby mohou změnit odpověď?
 
@@ -219,12 +219,12 @@ Kazuistiky jsou stavěny tak, že výsledek nese jediná rozhodná skutečnost �
 ## 13. Co komentář dosud neví a kdy se musí aktualizovat?
 
 **Odpověď pro tento komentář.**
-Současný místní korpus tvoří **úvod a 2** kapitoly a **0** karet rozhodnutí, doplněné samostatnou mapou zásad a modalit. Tento údaj vyjadřuje stav místních zdrojů, nikoli úplnost objektivního práva.
+Současný místní korpus tvoří **úvod a 2** kapitoly a **2** karty rozhodnutí NS, doplněné samostatnou mapou zásad a modalit. Tento údaj vyjadřuje stav místních zdrojů, nikoli úplnost objektivního práva.
 - [Metodická poznámka](00-uvod.md): „Tyto publikace nejsou součástí právního předpisu a místně k dispozici nejsou; všechna čísla v kazuistikách jsou proto hypotetická, nikoli údaje ČSÚ.“
 - [§ 10](02-statisticka-hodnota-koeficienty-ucinnost.md): „Místní konsolidace je účinná od 1. 9. 2025 a zdroj neuvádí konec účinnosti; pozdější změny místní zdroje nezachycují.“
 
 Kontrolní mezery zjištěné podle místní struktury:
-- místní judikatura neposkytuje citovatelnou tezi; složka `judikatura/` se doplní strojově později;
+- místní judikatura (2 karty NS) se týká jen ideálního podílu a podkladů zprávy pro oddlužení;
 - místní důvodová zpráva k nařízení ani k novele č. 305/2025 Sb. v repozitáři není;
 - statistické publikace ČSÚ místně nejsou; kazuistiky pracují s hypotetickými čísly;
 - původní znění § 4 až 8 je zachyceno jen v rozsahu změn provedených novelou;
@@ -235,4 +235,4 @@ Aktualizaci musí spustit zejména nová konsolidace nařízení po znění `SB-
 
 **Jak ji řešit.** Na konci každého výkladu veďte krátký stav poznání: ověřené pravidlo, použitý místní zdroj, otevřená otázka a událost vyžadující revizi. Tvrzení bez dohledatelného místního podkladu buď odstraňte, nebo je označte jako hypotézu; absenci rozhodnutí nikdy neformulujte jako ustálený právní závěr a hypotetické číslo nikdy jako statistický údaj.
 
-**Místní opora.** [rejstřík místního korpusu](INDEX.md); [místní zásady](ZASADY.md); [místní modality](PRAVNI-MODALITY.md); [Stav poznání, kapitolová úplnost a aktualizační spouštěče](HLOUBKOVY-VYKLAD.md). Složka `judikatura/` zatím chybí — **mezera**.
+**Místní opora.** [rejstřík místního korpusu](INDEX.md); [místní zásady](ZASADY.md); [místní modality](PRAVNI-MODALITY.md); [Stav poznání, kapitolová úplnost a aktualizační spouštěče](HLOUBKOVY-VYKLAD.md). Složka [judikatura/](judikatura/README.md) obsahuje 2 karty NS; judikatura přímo k nařízení chybí — **mezera**.
